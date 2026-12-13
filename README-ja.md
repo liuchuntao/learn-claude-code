@@ -445,3 +445,5 @@ MIT
 **Agency はモデルから生まれる。Harness が Agency を現実にする。優れた Harness を作れ。モデルが残りをやる。**
 
 **Bash is all you need. Real agents are all the universe needs.**
+
+**テスト:** リポジトリのルートで `python -m pytest tests -q` を実行します。

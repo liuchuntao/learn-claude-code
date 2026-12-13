@@ -472,3 +472,5 @@ MIT
 **Bash is all you need. Real agents are all the universe needs.**
 
 **这不是“照抄源码”，而是“理解核心设计，然后自己构建”。**
+
+**测试说明：** 在仓库根目录运行 `python -m pytest tests -q`。
